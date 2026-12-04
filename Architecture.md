@@ -36,6 +36,7 @@
     style E fill:#34a853,stroke:#188038,color:#fff
     style F fill:#fbbc04,stroke:#f29900,color:#000
     style G fill:#ea4335,stroke:#c5221f,color:#fff```
+```
 
 ## What This Connector Does
 
